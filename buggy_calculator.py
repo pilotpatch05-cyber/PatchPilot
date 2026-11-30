@@ -1,5 +1,5 @@
 def calculate_discount(price, discount_percent):
-    return price * discount_percent
+    return price * (discount_percent / 100)
 
 
 def calculate_tax(price, tax_rate):
@@ -21,6 +21,4 @@ def process_order(price, discount_percent, tax_rate):
     if final_price < price:
         return "Payment successful"
 
-    return f"Payment successful: {final_price}" 
-
-# Automatic webhook re-test
+    return f"Payment successful: {final_price}"
